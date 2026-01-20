@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Quiz</string>
+    <string name="quiz_questions">Test your knowledge with 10 questions!</string>
+    <string name="quiz">Quiz</string>
+    <string name="instructions">Instructions:</string>
+    <string name="quiz_question_description">• Quiz consists of 10 multiple choice questions\n• Each correct answer: +10 points\n• No negative marking\n• Time limit: None</string>
+    <string name="start_quiz">Start Quiz</string>
+    <string name="questions">Questions 1/10</string>
+    <string name="score">Score: 0</string>
+    <string name="question">Question will appear here</string>
+    <string name="option_1">Option 1</string>
+    <string name="option_4">Option 4</string>
+    <string name="option_3">Option 3</string>
+    <string name="option_2">Option 2</string>
+    <string name="trophy">🏆</string>
+</resources>
